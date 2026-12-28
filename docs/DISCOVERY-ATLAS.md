@@ -1,0 +1,15 @@
+# Discovery Atlas × Collector
+Approved direction C. Discovery uses a compact, map-inspired masthead, real editorial photography where available, a lead story selected from unseen records, two actionable related-reading tiles, and compact subsequent stories. Mobile search and format filters are revealed via the header search control; the topic selector remains visible in the feed. Existing Knowledge Journal fonts, the owner-supplied logo, themes, account-free local reading history, and source catalog are preserved.
+
+## Editorial imagery
+Ten original AI-generated editorial illustrations are used only for explicitly matched authored insights; they are not photos of the named authors or historical evidence. The focus photograph illustrates psychological safety in teams; the thumbnails illustrate cooperation, public speaking, mechanization, specialization, adaptation, distributed knowledge, physical frames of reference, cities, and strategic paths. All illustrations are labeled on lead/detail views, with descriptive alternative text on thumbnails. Publisher-supplied images still link to their original context and load directly from publisher websites; no publisher photograph is stored in the source repository. The contour motif is an original code-authored SVG. Images are individually compressed WebP files, lazy-loaded except the lead; the image preference disables both publisher imagery and original editorial illustrations.
+
+## Discovery behavior
+The lead is selected from the actual unseen eligible pool and never brought back after reading or marking Known. Curated relationships among particular original concepts are supplemented by the existing relevance matching algorithm. Only unseen suggestions are included in the inline rail, and they are reserved from the same visible feed page so the user does not encounter duplicate stories. Opening a related item marks it seen and removes its tile from the inline rail, with original sources, saved and history working as before. Asynchronous initial feed refresh preserves the lead and inline rail instead of replacing an article while being read. Compact mode preserves the previous text-focused choice. Filtering/searching remains scoped to eligible items.
+
+## Verification
+16 Node tests and 23 native Chromium interaction assertions passed against the actual Worker routes, using a snapshot of the published live feed. Tests include first-lead stability during a delayed live fetch, related titles and source, no duplicate inline suggestions in the visible feed, image decoding, opening/saving/history, unseen suppression, topic and book filter, compact mode, theme and image preferences surviving reload, and eight knowledge-tree branches. Browser viewport checks at 360×800, 390×844 and 1365×900 showed no JS errors and no page overflow. Physical-device verification is not claimed. Screenshots below depict the actual app, with our labeled original editorial illustrations.
+
+![Actual mobile discovery view](atlas/mobile.png)
+
+![Actual desktop discovery view](atlas/desktop.png)

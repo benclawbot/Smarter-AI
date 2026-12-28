@@ -1,0 +1,68 @@
+[
+  {
+    "width": 390,
+    "height": 844,
+    "title": "Teams learn when mistakes can be reported",
+    "saved": 1,
+    "notRepeated": true,
+    "errors": [],
+    "dims": {
+      "width": 390,
+      "scroll": 390,
+      "nav": {
+        "x": 0,
+        "y": 775.765625,
+        "width": 390,
+        "height": 68.234375,
+        "top": 775.765625,
+        "right": 390,
+        "bottom": 844,
+        "left": 0
+      }
+    }
+  },
+  {
+    "width": 360,
+    "height": 800,
+    "title": "Teams learn when mistakes can be reported",
+    "saved": 1,
+    "notRepeated": true,
+    "errors": [],
+    "dims": {
+      "width": 360,
+      "scroll": 360,
+      "nav": {
+        "x": 0,
+        "y": 731.765625,
+        "width": 360,
+        "height": 68.234375,
+        "top": 731.765625,
+        "right": 360,
+        "bottom": 800,
+        "left": 0
+      }
+    }
+  },
+  {
+    "width": 1365,
+    "height": 900,
+    "title": "Teams learn when mistakes can be reported",
+    "saved": 1,
+    "notRepeated": true,
+    "errors": [],
+    "dims": {
+      "width": 1365,
+      "scroll": 1365,
+      "nav": {
+        "x": 485.796875,
+        "y": 8,
+        "width": 465.09375,
+        "height": 44.5,
+        "top": 8,
+        "right": 950.890625,
+        "bottom": 52.5,
+        "left": 485.796875
+      }
+    }
+  }
+]

@@ -6,7 +6,11 @@
 
 [Open Smarter AI](https://smarter-ai.benclawbot.chatgpt.site)
 
-## Knowledge Journal edition
+## Discovery Atlas × Collector edition
+
+The approved photographic editorial stream offers a compact contour-map masthead, an unseen lead story, two inline related-reading choices, mobile search and topic controls, and original labeled editorial illustrations alongside source-provided graphics. [Design and QA](docs/DISCOVERY-ATLAS.md).
+
+## Knowledge Journal foundation
 
 A premium editorial design, with Paper as the default for new readers and an optional Night edition. The supplied logo and existing preferences are preserved. Headline and interface typefaces are self-hosted SIL Open Font License assets. See [design direction](docs/DESIGN.md) and [editorial design skill](skills/editorial-ui/SKILL.md).
 

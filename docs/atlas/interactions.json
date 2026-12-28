@@ -1,0 +1,94 @@
+[
+  {
+    "name": "First visible editorial lead",
+    "passed": true
+  },
+  {
+    "name": "Async live feed update keeps lead stable",
+    "passed": true
+  },
+  {
+    "name": "Inline related reading contains two genuine related ideas",
+    "passed": true
+  },
+  {
+    "name": "Inline recommendations correspond to known authored ideas",
+    "passed": true
+  },
+  {
+    "name": "Inline recommendations not duplicated in visible feed",
+    "passed": true
+  },
+  {
+    "name": "Lead photograph and related thumbnail decoded",
+    "passed": true
+  },
+  {
+    "name": "Related card opens actual own detail",
+    "passed": true
+  },
+  {
+    "name": "Original source link remains accessible",
+    "passed": true
+  },
+  {
+    "name": "Read related tile removed",
+    "passed": true
+  },
+  {
+    "name": "Related item in reading history",
+    "passed": true
+  },
+  {
+    "name": "Related item in saved library",
+    "passed": true
+  },
+  {
+    "name": "Seen related item excluded from feed",
+    "passed": true
+  },
+  {
+    "name": "Search revealed with correct aria state",
+    "passed": true
+  },
+  {
+    "name": "Search finds matching Babbage note",
+    "passed": true
+  },
+  {
+    "name": "Topic picker filters all article cards",
+    "passed": true
+  },
+  {
+    "name": "Book filter restricts actual formats",
+    "passed": true
+  },
+  {
+    "name": "Compact mode removes feature/inline rail",
+    "passed": true
+  },
+  {
+    "name": "Magazine restores feature",
+    "passed": true
+  },
+  {
+    "name": "Night reading theme switch available in settings",
+    "passed": true
+  },
+  {
+    "name": "Images setting suppresses editorial and publisher images",
+    "passed": true
+  },
+  {
+    "name": "Night and image preferences preserved on reload",
+    "passed": true
+  },
+  {
+    "name": "Separate knowledge tree retained",
+    "passed": true
+  },
+  {
+    "name": "No JavaScript errors",
+    "passed": true
+  }
+]
