@@ -6,6 +6,10 @@
 
 [Open Smarter AI](https://smarter-ai.benclawbot.chatgpt.site)
 
+## Knowledge Journal edition
+
+A premium editorial design, with Paper as the default for new readers and an optional Night edition. The supplied logo and existing preferences are preserved. Headline and interface typefaces are self-hosted SIL Open Font License assets. See [design direction](docs/DESIGN.md) and [editorial design skill](skills/editorial-ui/SKILL.md).
+
 ## What's included
 
 - Original editorial notes from 74 classic and modern concepts: business, human relationships, organizational design, first principles, science, philosophy, world knowledge and AI adaptation. Each includes a source, a practical application, and a limitation.
